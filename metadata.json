@@ -1,0 +1,9 @@
+
+{
+  "name": "Yash Nagpure Portfolio",
+  "description": "A high-end professional portfolio for Yash Nagpure, a senior web developer, featuring 10 elite projects and an integrated AI assistant powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
